@@ -21,7 +21,7 @@
     </scm>
 
     <properties>
-        <jahia-depends>default,jcontent-editor=3.0.1</jahia-depends>
+        <jahia-depends>default,jcontent=3.0.1</jahia-depends>
         <jahia.plugin.version>6.9</jahia.plugin.version>
         <java.version>17</java.version>
         <yarn.arguments>build:production</yarn.arguments>
