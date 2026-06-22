@@ -23,5 +23,5 @@
     <bean class="org.jahia.community.translation.deepl.listeners.GlossaryEntryListener" />
     <bean class="org.jahia.community.translation.deepl.listeners.GlossaryDataListener" />
 
-    <bean class="org.jahia.community.translation.deepl.spring.SpringConfigExtender" />
+    <!--<bean class="org.jahia.community.translation.deepl.spring.SpringConfigExtender" />-->
 </beans>
